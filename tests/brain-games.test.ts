@@ -41,10 +41,10 @@ function createMemoryStorage(initial: Record<string, string> = {}): Storage {
 }
 
 describe('games catalog', () => {
-  it('contains all 6 verified games with unique ids and https urls', () => {
-    expect(GAMES).toHaveLength(6);
+  it('contains all 7 verified games with unique ids and https urls', () => {
+    expect(GAMES).toHaveLength(7);
     const ids = new Set(GAMES.map((g) => g.id));
-    expect(ids.size).toBe(6);
+    expect(ids.size).toBe(7);
     for (const game of GAMES) {
       expect(game.url.startsWith('https://')).toBe(true);
     }

@@ -63,4 +63,13 @@ export const GAMES: readonly GameDefinition[] = [
     accentColor: '#7c3aed',
     badge: 'Clue',
   },
+  {
+    id: 'daily-tens',
+    name: 'Daily Tens',
+    publisher: 'DailyTens.com',
+    description: "Name all 10 answers in today's category before running out of lives.",
+    url: 'https://dailytens.com',
+    accentColor: '#d97706',
+    badge: 'Top 10',
+  },
 ] as const;
