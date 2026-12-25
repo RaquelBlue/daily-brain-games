@@ -72,4 +72,22 @@ export const GAMES: readonly GameDefinition[] = [
     accentColor: '#d97706',
     badge: 'Top 10',
   },
+  {
+    id: 'murdle',
+    name: 'Murdle',
+    publisher: 'Murdle.com',
+    description: "Use clues and a logic grid to solve today's cozy murder mystery.",
+    url: 'https://murdle.com/',
+    accentColor: '#991b1b',
+    badge: 'Logic',
+  },
+  {
+    id: 'globle',
+    name: 'Globle',
+    publisher: 'Globle',
+    description: 'Find the mystery country by following warmer colors on the globe.',
+    url: 'https://globle-game.com/',
+    accentColor: '#0284c7',
+    badge: 'Globe',
+  },
 ] as const;
