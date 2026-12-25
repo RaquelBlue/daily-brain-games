@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Daily Brain Games</title>
+    <meta name="theme-color" content="#FAF8F4" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Daily Brain Games" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="header-text">
+          <p id="today-date" class="date-label"></p>
+          <h1 class="app-title">Daily Brain Games</h1>
+        </div>
+        <button
+          id="open-christmas-btn"
+          type="button"
+          class="gift-button"
+          aria-label="Open Merry Christmas message"
+          title="Merry Christmas"
+        >
+          🎁
+        </button>
+      </header>
+
+      <main>
+        <section class="summary-card" aria-label="Daily progress and streaks">
+          <div class="summary-top">
+            <div>
+              <p class="summary-kicker">Today's Progress</p>
+              <p id="progress-headline" class="progress-headline">0 of 6 completed</p>
+            </div>
+            <div class="streak-pills">
+              <div class="streak-pill">
+                <span class="streak-value" id="active-streak">0</span>
+                <span class="streak-label">Day Streak</span>
+              </div>
+              <div class="streak-pill">
+                <span class="streak-value" id="sweep-streak">0</span>
+                <span class="streak-label">Full Sweeps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progress-bar-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <div class="history-strip" id="history-strip" aria-label="Last 7 days"></div>
+        </section>
+
+        <section class="games-grid" id="games-grid" aria-label="Daily games"></section>
+      </main>
+
+      <footer class="app-footer">
+        <p>Tap <strong>Play</strong> to open a game, then tap <strong>Done</strong> in the top-left corner when you're finished.</p>
+      </footer>
+    </div>
+
+    <dialog id="christmas-dialog" closedby="any" aria-labelledby="christmas-title">
+      <form method="dialog" class="christmas-card">
+        <div class="christmas-ornament" aria-hidden="true">🎄</div>
+        <h1 id="christmas-title">Merry Christmas</h1>
+        <p class="christmas-message">
+          Wishing you a cozy, joyful Christmas morning! Here are all six of your daily brain games in one easy place.
+        </p>
+        <button type="submit" value="play" class="christmas-cta" autofocus>Let's Play</button>
+      </form>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
